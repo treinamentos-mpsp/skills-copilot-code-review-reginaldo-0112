@@ -2,7 +2,7 @@
 applyTo: "backend/**/*,*.py"
 ---
 
-## Diretrizes de Backend
+## Diretrizes de Backend e pull request
 
 - Todos os endpoints de API devem ser definidos na pasta `routers`.
 - Carregue conteúdo de exemplo do banco de dados a partir do arquivo `database.py`.
